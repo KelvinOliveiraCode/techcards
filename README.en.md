@@ -6,7 +6,7 @@
 
 ## What it is
 
-This repository holds the **slide presentation** for the **TechCards** project: an offline desktop flashcard app for studying Operating Systems, Computer Architecture and Instrumental English — an academic project for a Computer Science course.
+This repository holds the **slide presentation** for the **TechCards** project: an offline desktop flashcard app for studying Operating Systems, Computer Architecture and Instrumental English, an academic project for a Computer Science course.
 
 The `index.html` file is a navigable deck (arrow keys ← →) explaining the product, the delivered scope, the technical decisions, the numbers and the roadmap. It describes the JavaFX application; the app's source code is not in this repository.
 
@@ -16,20 +16,20 @@ A working, navigable presentation with no build step. Academic project (TechCard
 
 ## Features
 
-- **Slide deck**: keyboard (← →) and control navigation.
-- **Project content**: context (4 subjects), delivered scope, stack decisions, study flow, numbers, phased roadmap and MCP proposal.
-- **Custom dark theme**: palette taken from the application's design system (JavaFX/CSS).
+- Slide deck: keyboard (← →) and control navigation.
+- Project content: context (4 subjects), delivered scope, stack decisions, study flow, numbers, phased roadmap and MCP proposal.
+- Custom dark theme: palette taken from the application's design system (JavaFX/CSS).
 
 ## What the presentation documents
 
 The TechCards app (Java 21 + JavaFX 21 + SQLite):
 
-- **Five screens**: Decks, Cards, Study, Dashboard and Settings.
+- Five screens: Decks, Cards, Study, Dashboard and Settings.
 - **90 cards in 3 decks** (OS, Architecture, English), seeded on first run.
-- **Protected CRUD**: the default deck is read-only; duplicate to edit.
-- **Configurable study**: shuffled queue (random or by difficulty), 3D flip, sound and streak.
-- **Error-oriented dashboard**: top 5 mistakes, per-deck performance, score and daily streak.
-- **Backup and restore**: export/import `.db`, restore seeds, clear history; logical deletion.
+- Protected CRUD: the default deck is read-only; duplicate to edit.
+- Configurable study: shuffled queue (random or by difficulty), 3D flip, sound and streak.
+- Error-oriented dashboard: top 5 mistakes, per-deck performance, score and daily streak.
+- Backup and restore: export/import `.db`, restore seeds, clear history; logical deletion.
 - **46 automated tests** (JUnit 5), 74.5 MB packaged with an embedded JRE via `jpackage`.
 
 ## Architecture (of the described app)
@@ -51,7 +51,7 @@ Dependencies flow one way: UI → Services → DAO → SQL. That isolates the bu
 
 ## Repository layout
 
-```
+```text
 techcards/
 ├── index.html     # slide presentation of the TechCards project
 ├── README.md      # pt-BR version
@@ -78,12 +78,12 @@ Static deck, no automated tests in this repository. The described app declares 4
 
 ## Technical decisions and trade-offs
 
-- **Single `index.html` deck**: easy to open and share; in exchange, all content lives in one large file.
-- **Dark theme with animated grid and blobs**: intentional for the presentation; the palette mirrors the real app.
+- Single `index.html` deck: easy to open and share; in exchange, all content lives in one large file.
+- Dark theme with animated grid and blobs: intentional for the presentation; the palette mirrors the real app.
 
 ## Known limitations and roadmap
 
-- **Presentation only**: the TechCards source (JavaFX/SQLite) is not in this repository.
+- Presentation only: the TechCards source (JavaFX/SQLite) is not in this repository.
 - Project roadmap (in the presentation): publish the code, UI polish, exam mode, spaced repetition (SM-2-like), search, PDF import and a local MCP server.
 
 ## Development process

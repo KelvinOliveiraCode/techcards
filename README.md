@@ -6,7 +6,7 @@
 
 ## O que é
 
-Este repositório contém a **apresentação em slides** do projeto **TechCards**: uma aplicação desktop offline de flashcards para estudo de Sistemas Operacionais, Arquitetura de Computadores e Inglês Instrumental — trabalho acadêmico do curso de Ciência da Computação.
+Este repositório contém a **apresentação em slides** do projeto **TechCards**: uma aplicação desktop offline de flashcards para estudo de Sistemas Operacionais, Arquitetura de Computadores e Inglês Instrumental, trabalho acadêmico do curso de Ciência da Computação.
 
 O arquivo `index.html` é um deck navegável (setas ← →) que explica o produto, o escopo entregue, as decisões técnicas, os números e o roadmap. Ele descreve o aplicativo JavaFX; o código-fonte do app não está neste repositório.
 
@@ -16,20 +16,20 @@ Apresentação funcional e navegável, sem build. Projeto acadêmico (aplicativo
 
 ## Funcionalidades
 
-- **Deck em slides**: navegação por teclado (← →) e por controles.
-- **Conteúdo do projeto**: contexto (4 disciplinas), escopo entregue, decisões de stack, fluxo de estudo, números, roadmap em fases e proposta MCP.
-- **Tema escuro próprio**: paleta extraída do design system do aplicativo (JavaFX/CSS).
+- Deck em slides: navegação por teclado (← →) e por controles.
+- Conteúdo do projeto: contexto (4 disciplinas), escopo entregue, decisões de stack, fluxo de estudo, números, roadmap em fases e proposta MCP.
+- Tema escuro próprio: paleta extraída do design system do aplicativo (JavaFX/CSS).
 
 ## O que a apresentação documenta
 
 O aplicativo TechCards (Java 21 + JavaFX 21 + SQLite):
 
-- **Cinco telas**: Decks, Cards, Estudo, Dashboard e Configurações.
+- Cinco telas: Decks, Cards, Estudo, Dashboard e Configurações.
 - **90 cards em 3 decks** (SO, Arquitetura, Inglês), semeados no primeiro uso.
-- **CRUD protegido**: deck padrão somente-leitura; duplicar para editar.
-- **Estudo configurável**: fila embaralhada (aleatório ou por dificuldade), virada 3D, som e streak.
-- **Dashboard orientado a erro**: top 5 erros, desempenho por deck, aproveitamento, streak.
-- **Backup e restauração**: exportar/importar `.db`, restaurar seeds, limpar histórico; exclusão lógica.
+- CRUD protegido: deck padrão somente-leitura; duplicar para editar.
+- Estudo configurável: fila embaralhada (aleatório ou por dificuldade), virada 3D, som e streak.
+- Dashboard orientado a erro: top 5 erros, desempenho por deck, aproveitamento, streak.
+- Backup e restauração: exportar/importar `.db`, restaurar seeds, limpar histórico; exclusão lógica.
 - **46 testes automatizados** (JUnit 5), 74,5 MB empacotado com JRE embarcado via `jpackage`.
 
 ## Arquitetura (do aplicativo descrito)
@@ -51,12 +51,19 @@ Dependências numa direção só: UI → Services → DAO → SQL. Isso isola a 
 
 ## Estrutura do repositório
 
-```
+```text
 techcards/
 ├── index.html     # apresentação em slides do projeto TechCards
 ├── README.md      # este arquivo (pt-BR)
 └── README.en.md   # versão em inglês
 ```
+
+## Pré-requisitos e instalação
+
+Não há instalação. O deck é um arquivo estático.
+
+- Qualquer navegador moderno (Chrome, Firefox, Edge ou Safari).
+- Nenhum servidor, build ou dependência.
 
 ## Como executar
 
@@ -78,12 +85,12 @@ Deck estático, sem testes automatizados neste repositório. O aplicativo descri
 
 ## Decisões técnicas e trade-offs
 
-- **Deck em um único `index.html`**: simples de abrir e transportar; em troca, todo o conteúdo vive num arquivo grande.
-- **Tema escuro com grid animado e blobs**: intencional para a apresentação; a paleta reflete o app real.
+- Deck em um único `index.html`: simples de abrir e transportar; em troca, todo o conteúdo vive num arquivo grande.
+- Tema escuro com grid animado e blobs: intencional para a apresentação; a paleta reflete o app real.
 
 ## Limitações conhecidas e roadmap
 
-- **Apenas a apresentação**: o código-fonte do TechCards (JavaFX/SQLite) não está neste repositório.
+- Apenas a apresentação: o código-fonte do TechCards (JavaFX/SQLite) não está neste repositório.
 - Roadmap do projeto (na apresentação): publicar o código, acabamento de interface, modo prova, revisão espaçada (tipo SM-2), busca, importação de PDF e servidor MCP local.
 
 ## Processo de desenvolvimento
